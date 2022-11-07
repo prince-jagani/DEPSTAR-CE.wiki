@@ -23,6 +23,5 @@ Welcome to the DEPSTAR-CE wiki!
 - Flowcharts
 - Extra Codes
 
-###### Repository created by [Prince Jagani](https://github.com/prince-jagani)
-###### Created on Sep 29, 2022
+###### v.0.1 (SEM-1)
 
