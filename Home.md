@@ -23,5 +23,5 @@ Welcome to the DEPSTAR-CE wiki!
 - Flowcharts
 - Extra Codes
 
-###### v.0.1 (SEM-1)
+##### v.0.1 (SEM-1)
 
